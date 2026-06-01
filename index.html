@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Married Life Sridharan ❤️ Swathi</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- Back To Top -->
+<button id="topBtn">⬆</button>
+
+<!-- Dark Mode Toggle -->
+<button id="themeBtn" class="theme-btn">🌙</button>
+
+<!-- Music Control -->
+<button id="musicBtn" class="music-btn">🎵</button>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Developer Button -->
+
+<a href=" https://sabitha200603.github.io/Sabitha-Sankar-Portfolio/"
+target="_blank"
+class="dev-btn">
+View Developer 💻
+</a>
+
+<!-- HERO SECTION -->
+
+<section class="welcome">
+
+<div class="hero-bg"></div>
+
+<div class="glass-box">
+
+<h1 id="typing"></h1>
+
+<p>
+Wishing a beautiful and joyful married life
+to Sridharan ❤️ Swathi
+</p>
+
+<div id="countdown" class="countdown"></div>
+
+<button class="btn"
+onclick="document.getElementById('timeline').scrollIntoView({behavior:'smooth'})">
+Explore Journey 💕
+</button>
+
+</div>
+
+</section>
+
+<!-- AUTO IMAGE SLIDER -->
+
+<section class="slider-section">
+
+<h2 class="title">
+Beautiful Moments 📸
+</h2>
+
+<div class="slider">
+
+<img id="slide" src="photo1.jpg" alt="Wedding Photo">
+
+</div>
+
+</section>
+
+<!-- LOVE STORY TIMELINE -->
+
+<section id="timeline">
+
+<h2 class="title">
+Love Story Timeline ❤️
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>💖 First Meeting</h3>
+<p>
+A beautiful beginning of a wonderful journey.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>🌸 Friendship</h3>
+<p>
+Moments filled with laughter and happiness.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>💍 Engagement</h3>
+<p>
+Two hearts promised forever.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>👰 Wedding Day</h3>
+<p>
+The start of a new life together.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- WEDDING SCHEDULE -->
+
+<section class="schedule">
+
+<h2 class="title">
+Wedding Schedule 📅
+</h2>
+
+<div class="schedule-box">
+
+<div class="event">
+<h3>🌼 Reception</h3>
+<p>6:00 PM</p>
+</div>
+
+<div class="event">
+<h3>💍 Wedding Ceremony</h3>
+<p>7:30 AM</p>
+</div>
+
+<div class="event">
+<h3>🍽️ Lunch</h3>
+<p>12:00 PM</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PARALLAX SECTION -->
+
+<section class="parallax">
+
+<div class="overlay">
+
+<h2>
+Together Forever ❤️
+</h2>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section>
+
+<h2 class="title">
+Photo Gallery 📷
+</h2>
+
+<div class="gallery">
+
+<div class="card" onclick="openImg('photo1.jpg')">
+<img src="photo1.jpg">
+<div class="quote">
+Beautiful Beginning 💖
+</div>
+</div>
+
+<div class="card" onclick="openImg('photo2.jpg')">
+<img src="photo2.jpg">
+<div class="quote">
+Made For Each Other ❤️
+</div>
+</div>
+
+<div class="card" onclick="openImg('photo3.jpg')">
+<img src="photo3.jpg">
+<div class="quote">
+Forever Together 🌸
+</div>
+</div>
+
+<div class="card" onclick="openImg('photo4.jpg')">
+<img src="photo4.jpg">
+<div class="quote">
+Endless Love ✨
+</div>
+</div>
+
+<div class="card" onclick="openImg('photo5.jpg')">
+<img src="photo5.jpg">
+<div class="quote">
+Happy Moments 💕
+</div>
+</div>
+
+<div class="card" onclick="openImg('photo6.jpg')">
+<img src="photo6.jpg">
+<div class="quote">
+Beautiful Memories 🌹
+</div>
+</div>
+
+<div class="card" onclick="openImg('photo7.jpg')">
+<img src="photo7.jpg">
+<div class="quote">
+Journey Of Love 💍
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- WISHES WALL -->
+
+<section class="wishes">
+
+<h2 class="title">
+Wishes Wall 💌
+</h2>
+
+<div class="wish-box">
+
+<p>
+💖 Wishing you both a lifetime filled with
+love, laughter and happiness.
+</p>
+
+<p>
+🌸 May every day bring new memories and joy.
+</p>
+
+<p>
+✨ Happy Married Life Sridharan & Swathi.
+</p>
+
+</div>
+
+</section>
+
+<!-- IMAGE POPUP -->
+
+<div class="popup"
+id="popup"
+onclick="closeImg()">
+
+<img id="popupImg">
+
+</div>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<h2>
+Happy Married Life
+Sridharan ❤️ Swathi
+</h2>
+
+<p>
+Made With Love 💖
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
